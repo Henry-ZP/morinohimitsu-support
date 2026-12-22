@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="森のひみつの遊び方、購入の復元、広告設定、Happiness-Tech へのお問い合わせ。">
+<meta name="theme-color" content="#dcebd6">
+<title>ゲームサポート｜森のひみつ</title>
+<style>
+* { box-sizing:border-box }
+:root { color-scheme:light; --pine:#163f35; --teal:#126051; --paper:#fffef5; --line:#c7d9c5; --cedar:#87431d }
+body { margin:0; color:var(--pine); background:#f3f5e8; font:1rem/1.9 "Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic Medium","Meiryo",sans-serif; line-break:strict; overflow-wrap:anywhere }
+a { color:var(--teal); text-underline-offset:.22em; text-decoration-thickness:.07em }
+a:hover { color:var(--cedar) }
+a:focus-visible { outline:3px solid #a74610; outline-offset:4px }
+header { background:#dcebd6 }
+.wrap,main,footer { width:min(47rem,93%); margin:auto }
+.top,nav,footer { display:flex; align-items:center; flex-wrap:wrap }
+.top,footer { justify-content:space-between; gap:.5rem; padding:1rem .4rem }
+nav { gap:clamp(.85rem,3vw,1.5rem); font-weight:600; font-size:.94rem }
+nav a,.brand { display:inline-flex; align-items:center; min-height:2.85rem; text-decoration:none; color:var(--pine) }
+nav a[aria-current] { text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:.55em; text-decoration-color:#9d501d }
+.brand { gap:.66rem; font-size:1.36rem; letter-spacing:.04em; font-weight:800 }
+.brand i { display:inline-block; width:1.13em; height:.88em; position:relative; border-radius:85% 8%; background:#176350; transform:rotate(-14deg) }
+.brand i:after { content:""; position:absolute; width:.83em; height:.58em; top:.68em; left:-.03em; border-radius:10% 90%; background:#68954f }
+.sky { position:relative; overflow:hidden; isolation:isolate; background:linear-gradient(#dcebd6 0%,#faf3ce 90%); padding-bottom:4.6rem }
+.sky .wrap { position:relative; padding:1.3rem .45rem 2.6rem }
+h1,h2,h3,p { margin:0 }
+h1 { font-size:clamp(1.42rem,5vw,2.26rem); line-height:1.44; letter-spacing:.025em; margin:.28rem 0; text-wrap:balance }
+.eyebrow { font:700 .81rem/1.6 Georgia,serif; letter-spacing:.165em; color:#714828 }
+.glen { position:absolute; z-index:-1; inset:auto 0 0; height:6rem; background:radial-gradient(ellipse 69% 95% at 8% 113%,#39755a 99%,transparent),radial-gradient(ellipse 56% 102% at 96% 110%,#4d8460 99%,transparent),radial-gradient(ellipse 65% 94% at 43% 132%,#96b978 99%,transparent) }
+.glen:before,.glen:after { content:""; position:absolute; border-radius:50%; width:.64rem; height:.64rem; background:#fff6c3; bottom:3rem; left:11%; box-shadow:1rem .75rem #f9c562,2rem -.5rem #fff6c3,3.2rem .25rem #fff6c3, -1.5rem .3rem #f9c562 }
+.glen:after { left:auto; right:9%; bottom:3.8rem }
+.hare { position:absolute; right:18%; bottom:-4.35rem; width:5rem; height:4rem; border-radius:55% 55% 42% 42%; background:radial-gradient(circle at 31% 47%,#493d2b .18rem,transparent .22rem),radial-gradient(circle at 69% 47%,#493d2b .18rem,transparent .22rem),radial-gradient(ellipse .26rem .2rem at 50% 55%,#ad5c43 90%,transparent),radial-gradient(ellipse .53rem .25rem at 19% 62%,#f5baa0 92%,transparent),radial-gradient(ellipse .53rem .25rem at 81% 62%,#f5baa0 92%,transparent),#fffdf1; box-shadow:0 0 0 2px #8f754b }
+.hare:before,.hare:after { content:""; position:absolute; z-index:-1; width:.75rem; height:2.8rem; top:-2.2rem; left:.5rem; border-radius:65%; transform:rotate(-14deg); background:#f6c5ae; border:.35rem solid #fffdf1; box-shadow:0 0 0 2px #8f754b }
+.hare:after { transform:rotate(14deg); left:auto; right:.55rem }
+main { background:var(--paper); margin-top:-1.2rem; position:relative; padding:clamp(1.2rem,5vw,3rem); border-radius:1.45rem; box-shadow:0 3px 0 #c8d8be,0 .45rem 1.1rem #183d2a0b }
+section { border-top:1px solid var(--line); padding-top:1.55rem; margin-top:1.7rem }
+h2 { font-size:1.26rem; display:flex; gap:.64rem; align-items:baseline; line-height:1.55; margin-bottom:.65rem }
+h2:before { content:""; flex:none; width:.95rem; height:.76rem; border-radius:80% 0; background:#478353; transform:rotate(-16deg) }
+h3 { font-size:1.04rem; margin:1rem 0 .25rem }
+p+p,ul,ol { margin:.65rem 0 0 }
+li+li { margin-top:.4rem }
+ul,ol { padding-left:1.5em }
+li::marker { color:var(--cedar); font-weight:700 }
+.lead { font-weight:650; font-size:1.08rem; text-wrap:balance }
+.note { background:#fff1d3; color:#623a16; padding:1rem 1.15rem; border-radius:.9rem; margin:1.25rem 0 }
+.address { font-family:"Avenir Next","Helvetica Neue",sans-serif; font-size:1.1rem; line-height:1.5; color:var(--pine); font-weight:650; -webkit-user-select:all; user-select:all; width:max-content; max-width:100%; padding:.45rem 0 }
+.button { font-weight:700; color:white; background:var(--teal); display:inline-block; padding:.68rem 1.35rem; text-decoration:none; border-radius:.85rem; box-shadow:0 3px 0 #0b4437; margin:.4rem 0 .8rem }
+.button:hover { background:#0c493d; color:white }
+.sub { font-size:.92rem; color:#445e50 }
+footer { padding:1.5rem .35rem 2.5rem; font-size:.89rem }
+footer a { display:inline-flex; align-items:center; min-height:2.75rem }
+@media(max-width:39rem) {
+  .top { padding:.55rem .3rem; gap:.08rem; justify-content:center }
+  nav { width:100%; justify-content:space-evenly; gap:.25rem; font-size:.91rem; border-top:1px solid #bdd3b7 }
+  .sky .wrap { padding:.7rem .4rem 2.5rem }
+  .hare { transform:scale(.83); right:19%; bottom:-4.48rem }
+  footer { justify-content:center; gap:0 1rem }
+  footer span { width:100%;text-align:center }
+}
+@media(prefers-reduced-motion:no-preference) { .button:active { transform:translateY(2px); box-shadow:none } }
+</style>
+</head>
+<body id="top">
+<header>
+<div class="wrap top"><a class="brand" href="index.html"><i aria-hidden="true"></i>森のひみつ</a>
+<nav aria-label="サイト内メニュー"><a href="index.html" aria-current="page">サポート</a><a href="privacy.html">プライバシー</a><a href="report.html">広告の報告</a></nav></div>
+<div class="sky">
+<div class="glen" aria-hidden="true"></div>
+<div class="wrap"><p class="eyebrow" lang="en">PLAYER GUIDE</p><h1>ゲームサポート</h1><i aria-hidden="true" class="hare"></i></div>
+</div>
+</header>
+<main>
+<p class="lead">「森のひみつ」は、草むらにかくれた動物を探すロジックパズルです。</p>
+<p>「かくれんぼ」には全100ステージ、動物は全70種類。見つけた動物は図鑑に記録されます。</p>
+<section>
+<h2>動物はどこにいるの？</h2>
+<p>どの行にも、どの列にも、同じ色のエリアにも、動物は1匹ずつ。動物のまわりの8マスに、ほかの動物はいません。</p>
+<ul><li>動物がいないと思うマスをタップすると、目印の石を置けます。</li>
+<li>動物がいると思うマスをダブルタップして探します。</li>
+<li>迷ったら「ヒント」で考え方を確認できます。何度でも無料です。</li></ul>
+<p>通常の探索では「双眼鏡」を使うと1匹を発見できます。その挑戦で獲得できる星は最大2つです。レア動物がいるときは、双眼鏡は使えません。葉っぱが3枚なくなっても、同じ問題にもう一度挑戦できます。</p>
+</section>
+<section id="purchase">
+<h2>購入したのに広告が出るとき</h2>
+<p>「自動広告をオフ（買い切り）」の対象は、バナー広告とステージ間に自動で出る広告です。双眼鏡や葉っぱを受け取るために自分で選んで見る広告は、購入後も利用できる場合があります。</p>
+<h3>購入を復元する手順</h3>
+<ol><li>購入したときと同じ Apple Account で App Store にサインインし、インターネットに接続します。</li>
+<li>ホーム右上の歯車から「設定」を開き、「購入を復元」を選びます。</li>
+<li>「購入済み・自動広告はオフです」と表示されるか確認します。反映されない場合は再購入せず、下の窓口にご相談ください。</li></ol>
+<p class="note">購入の復元で戻るのは、自動広告をオフにする権利です。ステージの進み具合や図鑑は端末に保存されます。トラブルの際は、アプリを削除する前にご相談ください。</p>
+</section>
+<section>
+<h2>広告の設定・報告</h2>
+<p>「設定」→「広告とプライバシー」で選択を変更できます。広告を許可しなくても遊べます。</p>
+<p><a href="report.html">不適切な広告を報告する</a>　<a href="privacy.html">プライバシーポリシー</a></p>
+</section>
+<section id="contact">
+<h2>お問い合わせ</h2>
+<p>運営者は Happiness-Tech です。不具合のご相談には、わかる範囲でステージ番号や画面の状態をお書きください。アカウント情報、注文番号や決済情報は送らないでください。</p>
+<p class="address">zpkby1314@gmail.com</p>
+<a class="button" href="mailto:zpkby1314@gmail.com?subject=%E3%80%90%E6%A3%AE%E3%81%AE%E3%81%B2%E3%81%BF%E3%81%A4%E3%80%91%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">メールで問い合わせる</a>
+<p class="sub">メールアプリが開かないときは、上のアドレスを長押ししてコピーしてください。送信はメールアプリで行います。</p>
+</section>
+</main>
+<footer><span>© Happiness-Tech</span><a href="privacy.html">プライバシー</a><a href="report.html">広告の報告</a><a href="#top">上に戻る ↑</a></footer>
+</body>
+</html>
