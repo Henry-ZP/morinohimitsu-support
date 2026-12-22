@@ -32,8 +32,8 @@ h1 { font-size:clamp(1.42rem,5vw,2.26rem); line-height:1.44; letter-spacing:.025
 .glen { position:absolute; z-index:-1; inset:auto 0 0; height:6rem; background:radial-gradient(ellipse 69% 95% at 8% 113%,#39755a 99%,transparent),radial-gradient(ellipse 56% 102% at 96% 110%,#4d8460 99%,transparent),radial-gradient(ellipse 65% 94% at 43% 132%,#96b978 99%,transparent) }
 .glen:before,.glen:after { content:""; position:absolute; border-radius:50%; width:.64rem; height:.64rem; background:#fff6c3; bottom:3rem; left:11%; box-shadow:1rem .75rem #f9c562,2rem -.5rem #fff6c3,3.2rem .25rem #fff6c3, -1.5rem .3rem #f9c562 }
 .glen:after { left:auto; right:9%; bottom:3.8rem }
-.hare { position:absolute; right:18%; bottom:-4.35rem; width:5rem; height:4rem; border-radius:55% 55% 42% 42%; background:radial-gradient(circle at 31% 47%,#493d2b .18rem,transparent .22rem),radial-gradient(circle at 69% 47%,#493d2b .18rem,transparent .22rem),radial-gradient(ellipse .26rem .2rem at 50% 55%,#ad5c43 90%,transparent),radial-gradient(ellipse .53rem .25rem at 19% 62%,#f5baa0 92%,transparent),radial-gradient(ellipse .53rem .25rem at 81% 62%,#f5baa0 92%,transparent),#fffdf1; box-shadow:0 0 0 2px #8f754b }
-.hare:before,.hare:after { content:""; position:absolute; z-index:-1; width:.75rem; height:2.8rem; top:-2.2rem; left:.5rem; border-radius:65%; transform:rotate(-14deg); background:#f6c5ae; border:.35rem solid #fffdf1; box-shadow:0 0 0 2px #8f754b }
+.hare { position:absolute; right:18%; bottom:-4.35rem; width:5rem; height:4rem; border-radius:55% 55% 42% 42%; background:radial-gradient(circle at 31% 47%,#493d2b .18rem,transparent .22rem),radial-gradient(circle at 69% 47%,#493d2b .18rem,transparent .22rem),radial-gradient(ellipse .26rem .2rem at 50% 55%,#ad5c43 90%,transparent),radial-gradient(ellipse .53rem .25rem at 19% 62%,#f5baa0 92%,transparent),radial-gradient(ellipse .53rem .25rem at 81% 62%,#f5baa0 92%,transparent),#fffdf1; border:2px solid #8f754b }
+.hare:before,.hare:after { content:""; position:absolute; z-index:-1; top:-2.2rem; left:.5rem; border-radius:65%; transform:rotate(-14deg); background:radial-gradient(ellipse 38% 40%,#f6c5ae 94%,#fffdf1 100%); width:1.35rem; height:3.4rem; border:2px solid #8f754b }
 .hare:after { transform:rotate(14deg); left:auto; right:.55rem }
 main { background:var(--paper); margin-top:-1.2rem; position:relative; padding:clamp(1.2rem,5vw,3rem); border-radius:1.45rem; box-shadow:0 3px 0 #c8d8be,0 .45rem 1.1rem #183d2a0b }
 section { border-top:1px solid var(--line); padding-top:1.55rem; margin-top:1.7rem }
@@ -58,6 +58,10 @@ footer a { display:inline-flex; align-items:center; min-height:2.75rem }
   .sky .wrap { padding:.7rem .4rem 2.5rem }
   .hare { transform:scale(.83); right:19%; bottom:-4.48rem }
   footer { justify-content:center; gap:0 1rem }
+  .notice .note { margin:.65rem 0; padding:.75rem .9rem; line-height:1.68 }
+  .notice .address { margin-top:.25rem; padding:.25rem 0 }
+  .notice .lead { line-height:1.7 }
+  .sub span { white-space:nowrap }
   footer span { width:100%;text-align:center }
 }
 @media(prefers-reduced-motion:no-preference) { .button:active { transform:translateY(2px); box-shadow:none } }
@@ -72,9 +76,9 @@ footer a { display:inline-flex; align-items:center; min-height:2.75rem }
 <div class="wrap"><p class="eyebrow" lang="en">AD REPORT</p><h1>不適切な広告の報告</h1><i aria-hidden="true" class="hare"></i></div>
 </div>
 </header>
-<main>
-<p class="lead">年齢に合わない内容や、閉じにくい広告などを見つけたら、Happiness-Tech までお知らせください。</p>
-<p class="note"><strong>広告をタップする必要はありません。</strong> 報告のために広告をもう一度表示したり、リンク先を開いたりしないでください。</p>
+<main class="notice">
+<p class="lead">年齢に合わない内容や、閉じにくい広告などをお知らせください。</p>
+<p class="note"><strong>広告をタップする必要はありません。</strong> 再表示やリンク先の確認も不要です。</p>
 <p class="address">zpkby1314@gmail.com</p>
 <a class="button" href="mailto:zpkby1314@gmail.com?subject=%E3%80%90%E6%A3%AE%E3%81%AE%E3%81%B2%E3%81%BF%E3%81%A4%E3%80%91%E5%BA%83%E5%91%8A%E3%81%AE%E5%A0%B1%E5%91%8A">広告をメールで報告する</a>
 <p class="sub">メールアプリが開かないときは、上のアドレスを長押ししてコピーしてください。送信はメールアプリで行います。</p>
@@ -87,7 +91,7 @@ footer a { display:inline-flex; align-items:center; min-height:2.75rem }
 </section>
 <section>
 <h2>報告後の対応</h2>
-<p>内容を確認し、必要に応じて広告配信元へ調査や対応を依頼します。個々の広告の停止や返信の時期はお約束できません。</p>
+<p>Happiness-Tech が内容を確認し、必要に応じて広告配信元へ調査や対応を依頼します。個々の広告の停止や返信の時期はお約束できません。</p>
 <p>アプリ内の「設定」→「広告とプライバシー」から、広告への同意を取り消せます。ご連絡の扱いと削除のご相談は<a href="privacy.html#contact">プライバシーポリシー</a>をご覧ください。</p>
 </section>
 </main>
